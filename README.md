@@ -1,6 +1,6 @@
 # MaCité+
 
-Application Cité Universitaire UCAO UUT — Résidences. PWA (Progressive Web App) + API backend.
+Application Cité  — Résidences. PWA (Progressive Web App) + API backend.
 
 ## Stack
 
@@ -98,7 +98,7 @@ Ou ajouter un script `backend/scripts/create-admin.js` qui hash le mot de passe 
 
 ## Structure
 
-- `backend/` : API Express (auth, résidents, loyers, plaintes, planning, annonces, chat, étude, jeux, dashboard, notifications).
+- `backend/` : API Express (auth, résidents, loyers, plaintes, planning, annonces, chat, dashboard, notifications).
 - `webapp/` : PWA React (écran résident + écran admin selon le rôle).
 - `database/schema.sql` : Schéma MySQL.
 - `ImageNews/`, `videosNews/` : Médias pour annonces / actualités (à servir en statique ou via API).
