@@ -1,0 +1,57 @@
+/**
+ * Puzzle Mots Croisés — Difficile (15×15)
+ * Vocabulaire riche, grille 15×15.
+ */
+export default {
+  id: 'crossword-hard',
+  title: 'Puzzle #3 — Difficile',
+  difficulty: 'hard',
+  size: 15,
+  grid: [
+    ['#', 'A', 'M', 'O', 'U', 'R', '#', '#', 'P', 'O', 'E', 'S', 'I', 'E', '#'],
+    ['#', 'R', '#', '#', '#', '#', '#', 'B', 'I', 'B', 'L', 'I', 'O', '#', '#'],
+    ['#', 'T', '#', '#', '#', 'C', 'H', 'A', 'T', 'E', 'A', 'U', '#', '#', '#'],
+    ['#', '#', '#', '#', '#', 'E', '#', '#', '#', '#', '#', '#', '#', 'R', '#'],
+    ['#', '#', 'P', 'H', 'I', 'L', 'O', 'S', 'O', 'P', 'H', 'E', '#', 'O', '#'],
+    ['#', '#', 'O', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', 'U', '#'],
+    ['#', '#', 'E', '#', '#', '#', '#', '#', '#', 'E', 'L', 'E', 'G', 'A', 'N'],
+    ['#', '#', 'T', '#', '#', '#', '#', '#', 'X', '#', '#', '#', '#', 'T', '#'],
+    ['#', '#', 'R', '#', '#', '#', '#', 'A', 'M', 'I', 'T', 'I', 'E', '#', 'E'],
+    ['#', '#', 'E', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', 'S'],
+    ['#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', 'P'],
+    ['L', 'I', 'T', 'T', 'E', 'R', 'A', 'T', 'U', 'R', 'E', '#', 'N', 'O', 'R'],
+    ['E', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', 'D'],
+    ['S', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#'],
+    ['#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#', '#'],
+  ],
+  clues: {
+    across: {
+      1: 'Sentiment passionné',
+      8: 'Art du verbe',
+      9: 'Livre sacré',
+      10: 'Demaine fortifié',
+      11: 'Penseur de la sagesse',
+      12: 'Raffiné, plein de grâce',
+      13: 'Lien entre amis',
+      14: 'Art des belles lettres',
+      15: 'Point cardinal',
+    },
+    down: {
+      1: 'Expression artistique',
+      2: 'Pronom',
+      3: 'Mammifère marin',
+      4: 'Pronom réfléchi',
+      5: 'Unité de temps',
+      6: 'Félin domestique',
+      7: 'Construction noble',
+      8: 'Poésie',
+      9: 'Bibliothèque',
+      10: 'Château',
+      11: 'Philosophe',
+      12: 'Élégant',
+      13: 'Amitié',
+      14: 'Littérature',
+      15: 'Nord',
+    },
+  },
+};

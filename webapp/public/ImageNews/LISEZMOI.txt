@@ -1,0 +1,9 @@
+Médias pour la section "Nouvelles & Événements" (page d'accueil).
+
+Copiez ici les images du dossier ImageNews à la racine du projet :
+  - 1.png, 3.png, 6.png
+  - Pour "Semaine de l'étudiant" : copiez "semaine de l'étudiant.jpeg" 
+    et renommez-la en "semaine-etudiant.jpeg" (sans espace ni apostrophe)
+    pour éviter les erreurs d'URL.
+
+Ces images s'afficheront dans le défilement horizontal sur la page d'accueil résident.

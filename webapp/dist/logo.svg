@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 80" width="200" height="80">
+  <text x="10" y="38" font-family="Arial, sans-serif" font-size="28" font-weight="bold" fill="#1e3a5f">MaCité</text>
+  <text x="108" y="32" font-family="Arial, sans-serif" font-size="20" fill="#1e3a5f">+</text>
+  <ellipse cx="100" cy="62" rx="45" ry="8" fill="none" stroke="#1e3a5f" stroke-width="2"/>
+  <ellipse cx="100" cy="62" rx="42" ry="6" fill="none" stroke="#8b2942" stroke-width="1.5"/>
+  <rect x="70" y="45" width="12" height="14" fill="#5a8fb4" rx="1"/>
+  <rect x="85" y="40" width="12" height="19" fill="#5a8fb4" rx="1"/>
+  <rect x="100" y="48" width="12" height="11" fill="#5a8fb4" rx="1"/>
+  <line x1="73" y1="48" x2="76" y2="48" stroke="white" stroke-width="1"/>
+  <line x1="88" y1="43" x2="91" y2="43" stroke="white" stroke-width="1"/>
+  <line x1="103" y1="51" x2="106" y2="51" stroke="white" stroke-width="1"/>
+</svg>

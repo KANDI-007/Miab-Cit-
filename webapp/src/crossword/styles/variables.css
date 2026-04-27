@@ -1,0 +1,24 @@
+:root {
+  --cw-bg: #F8F5F0;
+  --cw-grid-bg: #FFFFFF;
+  --cw-black: #1C1C1E;
+  --cw-active: #D4AF37;
+  --cw-word: #F5E6C8;
+  --cw-correct: #2D6A4F;
+  --cw-incorrect: #C0392B;
+  --cw-num: #888888;
+  --cw-border: #E0D8CC;
+  --cw-def-bg: #FDFAF6;
+  --cw-def-text: #2C2C2C;
+  --cw-accent: #D4AF37;
+  --cw-header-bg: #1C1C1E;
+  --cw-header-text: #F8F5F0;
+  --cw-font-title: 'Playfair Display', Georgia, serif;
+  --cw-font-cell: 'EB Garamond', Georgia, serif;
+  --cw-font-num: 'Inter', sans-serif;
+  --cw-font-def: 'DM Sans', Inter, sans-serif;
+  --cw-font-ui: 'Inter', sans-serif;
+  --cw-radius: 16px;
+  --cw-shadow: 0 8px 40px rgba(0,0,0,0.08);
+  --cw-shadow-soft: 0 4px 24px rgba(0,0,0,0.06);
+}

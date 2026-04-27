@@ -1,0 +1,3 @@
+# Fichiers utilisateur (chat) — ne pas versionner
+chat/*
+!chat/.gitkeep

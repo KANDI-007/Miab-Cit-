@@ -1,0 +1,19 @@
+{
+  "plugins": {
+    "figma": {
+      "enabled": true
+    },
+    "phantom-connect": {
+      "enabled": true
+    },
+    "stripe": {
+      "enabled": true
+    },
+    "notion-workspace": {
+      "enabled": true
+    },
+    "database-skills": {
+      "enabled": true
+    }
+  }
+}
